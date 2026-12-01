@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
   "source": "pubchem",
-  "last_collected_at": "2026-11-15T12:44:06Z",
-  "last_changed_at": "2026-11-15T12:44:06Z",
+  "last_collected_at": "2026-12-01T23:39:32Z",
+  "last_changed_at": "2026-12-01T23:39:32Z",
   "latest_file": "snapshots/clinical_trials/latest/trials.json",
-  "latest_checksum": "a5f9b9e0c3505013a37571a0704d93efc586579d1e2a78961abb55dffa089790",
-  "latest_row_count": 108078,
-  "history_count": 33,
-  "last_pruned_count": 12,
-  "latest_snapshot": "snapshots/clinical_trials/history/trials_20261115T124406Z.json",
+  "latest_checksum": "ab6537669678e0a76b1da6d2e2667cd6ccd8b2ebeecb741537852e45643a559d",
+  "latest_row_count": 106156,
+  "history_count": 27,
+  "last_pruned_count": 21,
+  "latest_snapshot": "snapshots/clinical_trials/history/trials_20261201T233932Z.json",
   "history_counts": {
-    "trials": 33,
-    "compounds": 33,
-    "trials_compact": 31
+    "trials": 27,
+    "compounds": 27,
+    "trials_compact": 25
   },
   "changed_assets": [
     "trials",
@@ -22,21 +22,21 @@
   "assets": {
     "trials": {
       "latest_file": "snapshots/clinical_trials/latest/trials.json",
-      "latest_checksum": "a5f9b9e0c3505013a37571a0704d93efc586579d1e2a78961abb55dffa089790",
-      "latest_row_count": 108078,
-      "latest_snapshot": "snapshots/clinical_trials/history/trials_20261115T124406Z.json"
+      "latest_checksum": "ab6537669678e0a76b1da6d2e2667cd6ccd8b2ebeecb741537852e45643a559d",
+      "latest_row_count": 106156,
+      "latest_snapshot": "snapshots/clinical_trials/history/trials_20261201T233932Z.json"
     },
     "compounds": {
       "latest_file": "snapshots/clinical_trials/latest/compounds.json",
-      "latest_checksum": "9a1c2f856e3a2f6657b54a8c057079132647d8a02c8d76f4a0731b7b754b0d5f",
-      "latest_row_count": 12260,
-      "latest_snapshot": "snapshots/clinical_trials/history/compounds_20261115T124406Z.json"
+      "latest_checksum": "65822ba9c5e3cd52e6f45fb597352c8c84e41477ca9cd26ef3952d5030f8345e",
+      "latest_row_count": 13208,
+      "latest_snapshot": "snapshots/clinical_trials/history/compounds_20261201T233932Z.json"
     },
     "trials_compact": {
       "latest_file": "snapshots/clinical_trials/latest/trials_compact.json",
-      "latest_checksum": "cb8fe0c766c3d791ce7fb2a09d67aca95cabf2ed131503f14dc93145dabda12a",
-      "latest_row_count": 108078,
-      "latest_snapshot": "snapshots/clinical_trials/history/trials_compact_20261115T124406Z.json"
+      "latest_checksum": "da212d3b68110db4bc5d00338f3d0aa5cd146a8e7a1924b121123a27bcbd0865",
+      "latest_row_count": 106156,
+      "latest_snapshot": "snapshots/clinical_trials/history/trials_compact_20261201T233932Z.json"
     }
   }
 }
