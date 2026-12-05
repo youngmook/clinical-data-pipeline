@@ -1721134,5 +1721134,452 @@
       "clinicaltrials_jp"
     ],
     "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5870,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5871,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5877,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5878,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5881,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5883,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5892,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5893,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5903,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5904,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5905,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5906,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5909,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5910,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5917,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5918,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5920,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5922,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5924,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5927,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5935,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5943,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5944,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5950,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5951,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5957,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5959,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5971,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5974,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5978,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5988,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5991,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5994,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5995,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 5997,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6005,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6010,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6014,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6036,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6047,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6057,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6058,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6137,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6175,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6196,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6227,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cid": 6252,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
+  },
+  {
+    "cids": "6581|5280531",
+    "collection": "EU Clinical Trials Register",
+    "collection_code": "clinicaltrials_eu",
+    "condition": "Patients suffering from keratoconjunctivitis sicca (dry eye) and break-up-time (BUT) values < 10 sec",
+    "date": "2006-04-21",
+    "diseaseids": "8225",
+    "id": "2006-000991-34",
+    "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2006-000991-34",
+    "link": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2006-000991-34",
+    "phase": "Phase 4",
+    "status": "Ongoing",
+    "title": "A randomized, double-blind, monocentric phase IV clinical study on the ocular tolerability of a topical ophthalmic product containing Retinolpalmitat 1000 I.U. in comparison to a reference product containing Carbomer 0.2 % with repeated ocular applications over 12 months in 120 patients with keratoconjunctivitis sicca",
+    "cid": 6581
+  },
+  {
+    "cid": 54737623,
+    "collections": [
+      "clinicaltrials",
+      "clinicaltrials_eu",
+      "clinicaltrials_jp"
+    ],
+    "error": "trials_union_error:PubChemWebFallbackError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/sdq/sphinxql.cgi: {\n  \"SDQOutputSet\": [\n    {\n      \"status\": {\n        \"code\": -4,\n        \"warning\": [\n          \"Warning: too many requests or server too busy.\"\n        ]\n      },\n      \"inputCount\": 0,\n      \"totalCount\": 0\n    }\n  ]\n}\n"
   }
 ]
