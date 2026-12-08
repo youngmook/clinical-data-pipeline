@@ -1721670,5 +1721670,37 @@
     "status": "Completed",
     "title": "To investigate the effect of vitamin K supplementation on markers of bone turnover and bone density in adolescents and adults with cystic fibrosis",
     "cid": 8555
+  },
+  {
+    "cids": "5234",
+    "collection": "ClinicalTrials.gov",
+    "collection_code": "clinicaltrials",
+    "condition": null,
+    "conditions": "Hemophilia a|Hemophilia B|Blood Coagulation Disorders",
+    "date": "2024-09-27",
+    "diseaseids": null,
+    "id": "NCT06025552",
+    "id_url": "https://clinicaltrials.gov/ct2/show/NCT06025552",
+    "interventions": "Normal saline",
+    "link": "https://clinicaltrials.gov/ct2/show/NCT06025552",
+    "phase": "Phase 1",
+    "status": "Completed",
+    "title": "Study of TU7710 in Warfarin Anti-coagulated Healthy Male Subjects",
+    "cid": 5234
+  },
+  {
+    "cids": "14249",
+    "collection": "EU Clinical Trials Register",
+    "collection_code": "clinicaltrials_eu",
+    "condition": "Relapsing multiple sclerosis",
+    "date": "2012-05-19",
+    "diseaseids": "8532",
+    "id": "2011-004475-36",
+    "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2011-004475-36",
+    "link": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2011-004475-36",
+    "phase": "Phase 2",
+    "status": "Completed",
+    "title": "A Phase IIa, randomized, double-blind, placebo-controlled, exploratory, dose-ranging study to evaluate the safety, effectiveness and pharmacokinetics of three courses of DC-TAB treatment in patients with multiple sclerosis",
+    "cid": 14249
   }
 ]
