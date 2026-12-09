@@ -1,36 +1,35 @@
 {
   "schema_version": 2,
   "source": "pubchem",
-  "last_collected_at": "2026-12-08T17:13:55Z",
-  "last_changed_at": "2026-12-08T17:13:55Z",
+  "last_collected_at": "2026-12-09T19:14:47Z",
+  "last_changed_at": "2026-12-09T19:14:47Z",
   "latest_file": "snapshots/clinical_trials/latest/trials.json",
-  "latest_checksum": "48c66ecbacd01f40be7eba03beacdb9d134e8d3f965e03239c5b0912cc702917",
+  "latest_checksum": "27bcb458337fd7913fb620461ff198c921842157b119b98e879311dbeb034745",
   "latest_row_count": 107443,
-  "history_count": 28,
+  "history_count": 29,
   "last_pruned_count": 0,
-  "latest_snapshot": "snapshots/clinical_trials/history/trials_20261208T171355Z.json",
+  "latest_snapshot": "snapshots/clinical_trials/history/trials_20261209T191447Z.json",
   "history_counts": {
-    "trials": 28,
-    "compounds": 28,
+    "trials": 29,
+    "compounds": 29,
     "trials_compact": 26
   },
   "changed_assets": [
     "trials",
-    "compounds",
-    "trials_compact"
+    "compounds"
   ],
   "assets": {
     "trials": {
       "latest_file": "snapshots/clinical_trials/latest/trials.json",
-      "latest_checksum": "48c66ecbacd01f40be7eba03beacdb9d134e8d3f965e03239c5b0912cc702917",
+      "latest_checksum": "27bcb458337fd7913fb620461ff198c921842157b119b98e879311dbeb034745",
       "latest_row_count": 107443,
-      "latest_snapshot": "snapshots/clinical_trials/history/trials_20261208T171355Z.json"
+      "latest_snapshot": "snapshots/clinical_trials/history/trials_20261209T191447Z.json"
     },
     "compounds": {
       "latest_file": "snapshots/clinical_trials/latest/compounds.json",
-      "latest_checksum": "e0ed0ff62cc2257c14be57f9d6559fb48b87e8243ae85be1261bbbe72d8388e7",
+      "latest_checksum": "37634115389bc237f4062380d82dbe78a6573d3e2a934d78000193012b6fd5e9",
       "latest_row_count": 13510,
-      "latest_snapshot": "snapshots/clinical_trials/history/compounds_20261208T171355Z.json"
+      "latest_snapshot": "snapshots/clinical_trials/history/compounds_20261209T191447Z.json"
     },
     "trials_compact": {
       "latest_file": "snapshots/clinical_trials/latest/trials_compact.json",
