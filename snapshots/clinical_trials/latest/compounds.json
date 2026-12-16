@@ -9789,7 +9789,7 @@
     "inchikey": "DJWUNCQRNNEAKC-UHFFFAOYSA-L",
     "iupac_name": "zinc diacetate",
     "image_base64": null,
-    "compound_error": null
+    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11192/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 11207,
@@ -9797,7 +9797,7 @@
     "inchikey": "KNWQLFOXPQZGPX-UHFFFAOYSA-N",
     "iupac_name": "methanesulfonyl fluoride",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11207/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11224,
@@ -9821,7 +9821,7 @@
     "inchikey": "IQFVPQOLBLOTPF-UHFFFAOYSA-L",
     "iupac_name": "disodium;4-amino-3-[[4-[4-[(1-amino-4-sulfonatonaphthalen-2-yl)diazenyl]phenyl]phenyl]diazenyl]naphthalene-1-sulfonate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11313/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11333,
@@ -9837,7 +9837,7 @@
     "inchikey": "HNSDLXPSAYFUHK-UHFFFAOYSA-N",
     "iupac_name": "1,4-bis(2-ethylhexoxy)-1,4-dioxobutane-2-sulfonic acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11339/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11368,
@@ -9845,7 +9845,7 @@
     "inchikey": "QVPSGVSNYPRFAS-UHFFFAOYSA-N",
     "iupac_name": "4-[1-hydroxy-2-(1-phenoxypropan-2-ylamino)propyl]phenol;hydrochloride",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11368/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11388,
@@ -9853,7 +9853,7 @@
     "inchikey": "SOPPBXUYQGUQHE-JTQLQIEISA-N",
     "iupac_name": "3-[(2S)-1,2,3,6-tetrahydropyridin-2-yl]pyridine",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11388/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11413,
@@ -9877,7 +9877,7 @@
     "inchikey": "HOPSCVCBEOCPJZ-UHFFFAOYSA-N",
     "iupac_name": "carboxymethyl(trimethyl)azanium chloride",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11545/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11548,
@@ -9885,7 +9885,7 @@
     "inchikey": "XXRMYXBSBOVVBH-UHFFFAOYSA-N",
     "iupac_name": "2-carbamoyloxypropyl(trimethyl)azanium chloride",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11548/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11683,
@@ -9909,7 +9909,7 @@
     "inchikey": "SZTBMYHIYNGYIA-UHFFFAOYSA-N",
     "iupac_name": "2-chloroprop-2-enoic acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11735/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11973,
@@ -9917,7 +9917,7 @@
     "inchikey": "BZACJASHKPPTKX-UHFFFAOYSA-N",
     "iupac_name": "3-bromo-4-[3-(2-bromo-4-carbamimidoylphenoxy)propoxy]benzenecarboximidamide;2-hydroxyethanesulfonic acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11973/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 12035,
@@ -9933,7 +9933,7 @@
     "inchikey": "XXRCUYVCPSWGCC-UHFFFAOYSA-N",
     "iupac_name": "ethyl 2-oxopropanoate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/12041/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 12047,
@@ -9973,13 +9973,13 @@
     "inchikey": "CNBGNNVCVSKAQZ-UHFFFAOYSA-N",
     "iupac_name": "3-(1-benzylindazol-3-yl)oxy-N,N-dimethylpropan-1-amine",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/12555/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 12560,
-    "smiles": "CCC1C(C(C(C(=O)C(CC(C(C(C(C(C(=O)O1)C)OC2CC(C(C(O2)C)O)(C)OC)C)OC3C(C(CC(O3)C)N(C)C)O)(C)O)C)C)O)(C)O",
-    "inchikey": "ULGZDMOVFRHVEP-RWJQBGPGSA-N",
-    "iupac_name": "(3R,4S,5S,6R,7R,9R,11R,12R,13S,14R)-6-[(2S,3R,4S,6R)-4-(dimethylamino)-3-hydroxy-6-methyloxan-2-yl]oxy-14-ethyl-7,12,13-trihydroxy-4-[(2R,4R,5S,6S)-5-hydroxy-4-methoxy-4,6-dimethyloxan-2-yl]oxy-3,5,7,9,11,13-hexamethyl-oxacyclotetradecane-2,10-dione",
+    "smiles": null,
+    "inchikey": null,
+    "iupac_name": null,
     "image_base64": null,
     "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/12560/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
@@ -9989,7 +9989,7 @@
     "inchikey": "CZWCKYRVOZZJNM-USOAJAOKSA-N",
     "iupac_name": "[(3S,8R,9S,10R,13S,14S)-10,13-dimethyl-17-oxo-1,2,3,4,7,8,9,11,12,14,15,16-dodecahydrocyclopenta[a]phenanthren-3-yl] hydrogen sulfate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/12594/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 12597,
@@ -10005,7 +10005,7 @@
     "inchikey": "NOPFSRXAKWQILS-UHFFFAOYSA-N",
     "iupac_name": "docosan-1-ol",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/12620/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 12675,
@@ -10021,7 +10021,7 @@
     "inchikey": "JCBIVZZPXRZKTI-UHFFFAOYSA-N",
     "iupac_name": "2-[4-[(7-chloroquinolin-4-yl)amino]pentyl-ethylamino]ethanol;sulfuric acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/12947/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 13099,
@@ -10053,7 +10053,7 @@
     "inchikey": "LVGUZGTVOIAKKC-UHFFFAOYSA-N",
     "iupac_name": "1,1,1,2-tetrafluoroethane",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13129/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 13136,
@@ -10085,7 +10085,7 @@
     "inchikey": "FJIKWRGCXUCUIG-UHFFFAOYSA-N",
     "iupac_name": "7-chloro-5-(2-chlorophenyl)-3-hydroxy-1-methyl-3H-1,4-benzodiazepin-2-one",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13314/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 13335,
@@ -10101,13 +10101,13 @@
     "inchikey": "JXLYSJRDGCGARV-CFWMRBGOSA-N",
     "iupac_name": "methyl (1R,9R,10S,11R,12R,19R)-11-acetyloxy-12-ethyl-4-[(13S,15R,17S)-17-ethyl-17-hydroxy-13-methoxycarbonyl-1,11-diazatetracyclo[13.3.1.04,12.05,10]nonadeca-4(12),5,7,9-tetraen-13-yl]-10-hydroxy-5-methoxy-8-methyl-8,16-diazapentacyclo[10.6.1.01,9.02,7.016,19]nonadeca-2,4,6,13-tetraene-10-carboxylate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13342/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 13344,
-    "smiles": "C(C(=O)[O-])C(CC(=O)[O-])(C(=O)[O-])O.[K+].[K+].[K+]",
-    "inchikey": "QEEAPRPFLLJWCF-UHFFFAOYSA-K",
-    "iupac_name": "tripotassium;2-hydroxypropane-1,2,3-tricarboxylate",
+    "smiles": null,
+    "inchikey": null,
+    "iupac_name": null,
     "image_base64": null,
     "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13344/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
@@ -10125,7 +10125,7 @@
     "inchikey": "WJSIUCDMWSDDCE-UHFFFAOYSA-K",
     "iupac_name": "trilithium;2-hydroxypropane-1,2,3-tricarboxylate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13520/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 13711,
@@ -10133,7 +10133,7 @@
     "inchikey": "CKTSBUTUHBMZGZ-SHYZEUOFSA-N",
     "iupac_name": "4-amino-1-[(2R,4S,5R)-4-hydroxy-5-(hydroxymethyl)oxolan-2-yl]pyrimidin-2-one",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13711/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 13769,
@@ -10141,7 +10141,7 @@
     "inchikey": "BPEWUONYVDABNZ-DZBHQSCQSA-N",
     "iupac_name": "(4aS,4bR,10aR,10bS,12aS)-10a,12a-dimethyl-4,4a,4b,5,6,10b,11,12-octahydro-3H-naphtho[2,1-f]chromene-2,8-dione",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13769/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 13770,
@@ -10173,7 +10173,7 @@
     "inchikey": "RZZPDXZPRHQOCG-OJAKKHQRSA-N",
     "iupac_name": "[[(2R,3S,4R,5R)-5-(4-amino-2-oxopyrimidin-1-yl)-3,4-dihydroxyoxolan-2-yl]methoxy-hydroxyphosphoryl] 2-(trimethylazaniumyl)ethyl phosphate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13804/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 13805,
@@ -10189,7 +10189,7 @@
     "inchikey": "IVLVTNPOHDFFCJ-UHFFFAOYSA-N",
     "iupac_name": "2-hydroxypropane-1,2,3-tricarboxylic acid;N-phenyl-N-[1-(2-phenylethyl)piperidin-4-yl]propanamide",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/13810/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 13849,
@@ -10201,9 +10201,9 @@
   },
   {
     "cid": 14046,
-    "smiles": "CC(C)COC(=O)C(=C)C#N",
-    "inchikey": "QRWOVIRDHQJFDB-UHFFFAOYSA-N",
-    "iupac_name": "2-methylpropyl 2-cyanoprop-2-enoate",
+    "smiles": null,
+    "inchikey": null,
+    "iupac_name": null,
     "image_base64": null,
     "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/14046/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
@@ -16609,17 +16609,17 @@
   },
   {
     "cid": 65664,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1CCC2C(C(OC3C24C1CCC(O3)(OO4)C)OC(=O)CCC(=O)O)C",
+    "inchikey": "FIHJKUPKCHIPAT-NKHDUEHSSA-N",
+    "iupac_name": "4-oxo-4-[[(1R,4S,5R,8S,9R,10R,12R,13R)-1,5,9-trimethyl-11,14,15,16-tetraoxatetracyclo[10.3.1.04,13.08,13]hexadecan-10-yl]oxy]butanoic acid",
     "image_base64": null,
     "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/65664/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 65681,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC(C)CN1C=NC2=C1C(=O)N(C(=O)N2C)C",
+    "inchikey": "WHUWQSQEVISUMC-UHFFFAOYSA-N",
+    "iupac_name": "1,3-dimethyl-7-(2-methylpropyl)purine-2,6-dione",
     "image_base64": null,
     "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/65681/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
@@ -18833,11 +18833,11 @@
   },
   {
     "cid": 83966,
-    "smiles": "CC(=O)NC1=CC=C(C=C1)O.CC(=O)OC1=CC=CC=C1C(=O)O",
-    "inchikey": "ZDPCIXZONVNODH-UHFFFAOYSA-N",
-    "iupac_name": "2-acetyloxybenzoic acid;N-(4-hydroxyphenyl)acetamide",
+    "smiles": null,
+    "inchikey": null,
+    "iupac_name": null,
     "image_base64": null,
-    "compound_error": null
+    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/83966/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 83969,
@@ -25345,19 +25345,19 @@
   },
   {
     "cid": 220197,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "COC1=C(C=C2C(=C1)C34CCN5CC3C6C7C4N2C(=O)CC7OCC=C6C5)OC",
+    "inchikey": "SNIQKBBBJUCTFG-UHFFFAOYSA-N",
+    "iupac_name": "4,5-dimethoxy-12-oxa-8,17-diazaheptacyclo[15.5.2.01,19.02,7.08,22.011,21.015,20]tetracosa-2,4,6,14-tetraen-9-one",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/220197/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 221493,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC(CCC(=O)O)C1CCC2C1(C(CC3C2C(CC4C3(CCC(C4)O)C)O)O)C",
+    "inchikey": "BHQCQFFYRZLCQQ-OELDTZBJSA-N",
+    "iupac_name": "(4R)-4-[(3R,5S,7R,8R,9S,10S,12S,13R,14S,17R)-3,7,12-trihydroxy-10,13-dimethyl-2,3,4,5,6,7,8,9,11,12,14,15,16,17-tetradecahydro-1H-cyclopenta[a]phenanthren-17-yl]pentanoic acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/221493/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 222284,
@@ -29569,11 +29569,11 @@
   },
   {
     "cid": 656822,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "C1=CC2=C(C(=C1)OC3C(C(C(C(O3)CO)O)O)O)C(=O)C4=C(C2C5C6=C(C(=CC=C6)OC7C(C(C(C(O7)CO)O)O)O)C(=O)C8=C5C=C(C=C8O)C(=O)O)C=C(C=C4O)C(=O)O",
+    "inchikey": "IPQVTOJGNYVQEO-JLDSCGAUSA-N",
+    "iupac_name": "9-[2-carboxy-4-hydroxy-10-oxo-5-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-9H-anthracen-9-yl]-4-hydroxy-10-oxo-5-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-9H-anthracene-2-carboxylic acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/656822/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 656823,
@@ -29809,11 +29809,11 @@
   },
   {
     "cid": 667477,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CN(C)CCC=C1C2=CC=CC=C2COC3=CC=CC=C31",
+    "inchikey": "ODQWQRRAPPTVAG-GZTJUZNOSA-N",
+    "iupac_name": "(3E)-3-(6H-benzo[c][1]benzoxepin-11-ylidene)-N,N-dimethylpropan-1-amine",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/667477/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 667484,
@@ -39257,19 +39257,19 @@
   },
   {
     "cid": 6917875,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CN1CC2C(C1)C3=C(C=CC(=C3)Cl)OC4=CC=CC=C24.C(=CC(=O)O)C(=O)O",
+    "inchikey": "GMDCDXMAFMEDAG-CHHFXETESA-N",
+    "iupac_name": "(Z)-but-2-enedioic acid;(2S,6S)-9-chloro-4-methyl-13-oxa-4-azatetracyclo[12.4.0.02,6.07,12]octadeca-1(18),7(12),8,10,14,16-hexaene",
     "image_base64": null,
     "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6917875/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 6917894,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC(C)CC(C(=O)NC(CCCN=C(N)N)C(=O)O)NC(=O)C(CC1=CC=CC=C1)NC(=O)CNC(=O)C(C)NC(=O)C(CC2=CC=C(C=C2)O)N",
+    "inchikey": "GDPHPXYFLPDZGH-XBTMSFKCSA-N",
+    "iupac_name": "(2S)-2-[[(2S)-2-[[(2S)-2-[[2-[[(2R)-2-[[(2S)-2-amino-3-(4-hydroxyphenyl)propanoyl]amino]propanoyl]amino]acetyl]amino]-3-phenylpropanoyl]amino]-4-methylpentanoyl]amino]-5-(diaminomethylideneamino)pentanoic acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/6917894/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 6917951,
@@ -45769,11 +45769,11 @@
   },
   {
     "cid": 10046897,
-    "smiles": "CCN1CCCC1CNC(=O)C2=CC(=C(C=C2OC)N)S(=O)(=O)CC.Cl",
-    "inchikey": "XFOYXFDTUMXXFP-UHFFFAOYSA-N",
-    "iupac_name": "4-amino-N-[(1-ethylpyrrolidin-2-yl)methyl]-5-ethylsulfonyl-2-methoxybenzamide;hydrochloride",
+    "smiles": null,
+    "inchikey": null,
+    "iupac_name": null,
     "image_base64": null,
-    "compound_error": null
+    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10046897/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 10048368,
@@ -47385,11 +47385,11 @@
   },
   {
     "cid": 10457739,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CCC(CC)COC(=O)C1CC2CC(CCC2CN1)CCC3=NNN=N3",
+    "inchikey": "NHYHKMQUHRGUEH-TWMKSMIVSA-N",
+    "iupac_name": "2-ethylbutyl (3S,4aR,6R,8aR)-6-[2-(2H-tetrazol-5-yl)ethyl]-1,2,3,4,4a,5,6,7,8,8a-decahydroisoquinoline-3-carboxylate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10457739/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 10458325,
@@ -47409,11 +47409,11 @@
   },
   {
     "cid": 10460379,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1=CC(=O)OC2=C1C=CC(=C2)NC(=O)C(CCCCNC(=O)C)NC(=O)CNC(=O)C(CC(C)C)NC(=O)C",
+    "inchikey": "YLJRILGAXBHXDZ-GOTSBHOMSA-N",
+    "iupac_name": "(2S)-6-acetamido-2-[[2-[[(2S)-2-acetamido-4-methylpentanoyl]amino]acetyl]amino]-N-(4-methyl-2-oxochromen-7-yl)hexanamide",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10460379/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 10460535,
@@ -47465,11 +47465,11 @@
   },
   {
     "cid": 10473088,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CCC(C=CC=CCC(C=CC=CC=CC(CCCC(=O)O)O)O)O",
+    "inchikey": "AOPOCGPBAIARAV-OTBJXLELSA-N",
+    "iupac_name": "(5S,6Z,8E,10E,12R,14Z,16E,18R)-5,12,18-trihydroxyicosa-6,8,10,14,16-pentaenoic acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/10473088/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 10477896,
@@ -47873,11 +47873,11 @@
   },
   {
     "cid": 11154544,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CCC1(C2C1CN(C2)CC3(CC4=CC=CC=C4C3)O)C5=CC(=CC=C5)NS(=O)(=O)C",
+    "inchikey": "ZBVPUFSKFGYNLC-RIKCKFAHSA-N",
+    "iupac_name": "N-[3-[(1S,5R)-6-ethyl-3-[(2-hydroxy-1,3-dihydroinden-2-yl)methyl]-3-azabicyclo[3.1.0]hexan-6-yl]phenyl]methanesulfonamide",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11154544/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11154555,
@@ -47889,11 +47889,11 @@
   },
   {
     "cid": 11154925,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1=CC2=C(N1)C=CC(=C2F)OC3=NC=NN4C3=C(C(=C4)OCC(C)OC(=O)C(C)N)C",
+    "inchikey": "LTEJRLHKIYCEOX-OCCSQVGLSA-N",
+    "iupac_name": "[(2R)-1-[4-[(4-fluoro-2-methyl-1H-indol-5-yl)oxy]-5-methylpyrrolo[2,1-f][1,2,4]triazin-6-yl]oxypropan-2-yl] (2S)-2-aminopropanoate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11154925/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11155873,
@@ -51825,19 +51825,19 @@
   },
   {
     "cid": 11953897,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CN1C(=NC(=O)C(=N1)[O-])SCC2=C(N3C(C(C3=O)NC(=O)C(=NOC)C4=CSC(=N4)N)SC2)C(=O)[O-].CN1C(=NC(=O)C(=N1)[O-])SCC2=C(N3C(C(C3=O)NC(=O)C(=NOC)C4=CSC(=N4)N)SC2)C(=O)[O-].O.O.O.O.O.O.O.[Na+].[Na+].[Na+].[Na+]",
+    "inchikey": "KTAVBOYXMBQFGR-MAODNAKNSA-J",
+    "iupac_name": "tetrasodium;bis((6R,7R)-7-[[(2Z)-2-(2-amino-1,3-thiazol-4-yl)-2-methoxyiminoacetyl]amino]-3-[(2-methyl-6-oxido-5-oxo-1,2,4-triazin-3-yl)sulfanylmethyl]-8-oxo-5-thia-1-azabicyclo[4.2.0]oct-2-ene-2-carboxylate);heptahydrate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11953897/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11953898,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1=CC2=C(C=C1C)N(C=N2)C3C(C(C(O3)CO)OP(=O)([O-])OC(C)CNC(=O)CCC4(C(C5C6(C(C(C(=N6)C(=C7C(C(C(=N7)C=C8C(C(C(=N8)C(=C4[N-]5)C)CCC(=O)N)(C)C)CCC(=O)N)(C)CC(=O)N)C)CCC(=O)N)(C)CC(=O)N)C)CC(=O)N)C)O.O.[Co]",
+    "inchikey": "ITFLMCXLENHUAD-PMEYKKDOSA-L",
+    "iupac_name": "cobalt;[(2R,3S,4R,5S)-5-(5,6-dimethylbenzimidazol-1-yl)-4-hydroxy-2-(hydroxymethyl)oxolan-3-yl] [(2S)-1-[3-[(2R,3R,4Z,7S,9Z,12S,13S,14Z,17S,18S,19R)-2,13,18-tris(2-amino-2-oxoethyl)-7,12,17-tris(3-amino-3-oxopropyl)-3,5,8,8,13,15,18,19-octamethyl-2,7,12,17-tetrahydro-1H-corrin-21-id-3-yl]propanoylamino]propan-2-yl] phosphate;hydrate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11953898/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 11953901,
@@ -58329,11 +58329,11 @@
   },
   {
     "cid": 23581846,
-    "smiles": "C1C(C(C(CN1)O)O)CO.C(C(C(=O)O)O)(C(=O)O)O",
-    "inchikey": "ULBPPCHRAVUQMC-MUMXBIPUSA-N",
-    "iupac_name": "(2R,3R)-2,3-dihydroxybutanedioic acid;(3R,4R,5R)-5-(hydroxymethyl)piperidine-3,4-diol",
+    "smiles": null,
+    "inchikey": null,
+    "iupac_name": null,
     "image_base64": null,
-    "compound_error": null
+    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/23581846/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 23581869,
@@ -59609,11 +59609,11 @@
   },
   {
     "cid": 23680518,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC12CC(C3C(C1CCC2(C(=O)COC(=O)CCC(=O)[O-])O)CCC4=CC(=O)C=CC34C)O.[Na+]",
+    "inchikey": "FKKAEMQFOIDZNY-CODXZCKSSA-M",
+    "iupac_name": "sodium 4-[2-[(8S,9S,10R,11S,13S,14S,17R)-11,17-dihydroxy-10,13-dimethyl-3-oxo-7,8,9,11,12,14,15,16-octahydro-6H-cyclopenta[a]phenanthren-17-yl]-2-oxoethoxy]-4-oxobutanoate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/23680518/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 23680530,
@@ -59753,11 +59753,11 @@
   },
   {
     "cid": 23684902,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "[Li+].C(C(C(C(C(C(=O)[O-])O)O)O)O)O",
+    "inchikey": "ZOTSUVWAEYHZRI-JJKGCWMISA-M",
+    "iupac_name": "lithium (2R,3S,4R,5R)-2,3,4,5,6-pentahydroxyhexanoate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/23684902/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 23684923,
@@ -60257,11 +60257,11 @@
   },
   {
     "cid": 23724843,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CCN1CCN(C(=O)C1=O)C(=O)NC(C2=CC=CC=C2)C(=O)NC3C4N(C3=O)C(C(S4)(C)C)C(=O)[O-].CC1(C(N2C(S1(=O)=O)CC2=O)C(=O)O)CN3C=CN=N3.[Na+]",
+    "inchikey": "TUPFOYXHAYOHIB-WZGOVNIISA-M",
+    "iupac_name": "sodium;(2S,5R,6R)-6-[[(2S)-2-[(4-ethyl-2,3-dioxopiperazine-1-carbonyl)amino]-2-phenylacetyl]amino]-3,3-dimethyl-7-oxo-4-thia-1-azabicyclo[3.2.0]heptane-2-carboxylate;(2S,3S,5R)-3-methyl-4,4,7-trioxo-3-(triazol-1-ylmethyl)-4lambda6-thia-1-azabicyclo[3.2.0]heptane-2-carboxylic acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/23724843/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 23724849,
@@ -67649,11 +67649,11 @@
   },
   {
     "cid": 46783598,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1=CC=C(C=C1)C23CC2CNC3.Cl",
+    "inchikey": "OTZOPAFTLUOBOM-LYCTWNKOSA-N",
+    "iupac_name": "(1R,5S)-1-(4-methylphenyl)-3-azabicyclo[3.1.0]hexane;hydrochloride",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/46783598/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 46783729,
@@ -72065,11 +72065,11 @@
   },
   {
     "cid": 56669626,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CCN1CCN(CC1)C2=CC=C(C=C2)NC3=CC(=NC=N3)N(C)C(=O)NC4=C(C(=CC(=C4Cl)OC)OC)Cl.OP(=O)(O)O",
+    "inchikey": "GUQNHCGYHLSITB-UHFFFAOYSA-N",
+    "iupac_name": "3-(2,6-dichloro-3,5-dimethoxyphenyl)-1-[6-[4-(4-ethylpiperazin-1-yl)anilino]pyrimidin-4-yl]-1-methylurea;phosphoric acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/56669626/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 56776542,
@@ -72081,19 +72081,19 @@
   },
   {
     "cid": 56828180,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CN(CC(=O)O)C(=NP(=O)([O-])[O-])N.O.O.O.O.[Na+].[Na+]",
+    "inchikey": "HUWYWJSJJDCZRQ-UHFFFAOYSA-L",
+    "iupac_name": "disodium;2-[methyl-[(E)-N'-phosphonatocarbamimidoyl]amino]acetic acid;tetrahydrate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/56828180/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 56832738,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CCOC1=C(C=C(C=C1)CC2=C(C=CC(=C2)C34C(C(C(C(O3)(CO4)CO)O)O)O)Cl)F",
+    "inchikey": "HYTPDMFFHVZBOR-VNXMGFANSA-N",
+    "iupac_name": "(1R,2S,3S,4R,5R)-5-[4-chloro-3-[(4-ethoxy-3-fluorophenyl)methyl]phenyl]-1-(hydroxymethyl)-6,8-dioxabicyclo[3.2.1]octane-2,3,4-triol",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/56832738/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 56833311,
@@ -78409,11 +78409,11 @@
   },
   {
     "cid": 71509318,
-    "smiles": "CC1C2N(C(C(=O)N1CC3=CC=CC4=C3N=CC=C4)CC5=CC=C(C=C5)OP(=O)(O)O)C(=O)CN(N2C(=O)NCC6=CC=CC=C6)C",
-    "inchikey": "VHOZWHQPEJGPCC-AZXNYEMZSA-N",
-    "iupac_name": "[4-[[(6S,9S,9aS)-1-(benzylcarbamoyl)-2,9-dimethyl-4,7-dioxo-8-(quinolin-8-ylmethyl)-3,6,9,9a-tetrahydropyrazino[2,1-c][1,2,4]triazin-6-yl]methyl]phenyl] dihydrogen phosphate",
+    "smiles": null,
+    "inchikey": null,
+    "iupac_name": null,
     "image_base64": null,
-    "compound_error": null
+    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/71509318/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 71511836,
@@ -81841,25 +81841,25 @@
   },
   {
     "cid": 76685198,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1=CC=C(O1)S(=O)(=O)NO",
+    "inchikey": "LIXKIXWSKOENAB-UHFFFAOYSA-N",
+    "iupac_name": "N-hydroxy-5-methylfuran-2-sulfonamide",
     "image_base64": null,
     "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/76685198/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 76685216,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1CN2C(C(O1)C)C3(CC4=CC5=C(C(=C42)F)ON=C5N6C(COC6=O)C)C(=O)NC(=O)NC3=O",
+    "inchikey": "ZSWMIFNWDQEXDT-ZESJGQACSA-N",
+    "iupac_name": "(4'R,6'S,7'S)-17'-fluoro-4',6'-dimethyl-13'-[(4S)-4-methyl-2-oxo-1,3-oxazolidin-3-yl]spiro[1,3-diazinane-5,8'-5,15-dioxa-2,14-diazatetracyclo[8.7.0.02,7.012,16]heptadeca-1(17),10,12(16),13-tetraene]-2,4,6-trione",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/76685216/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 76853225,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC(CCC=C(C)C)NC.CC(CCC=C(C)C)NC.C(C(C(C(=O)O)O)O)(C(C(=O)O)O)O",
+    "inchikey": "WSXKZIDINJKWPM-QIVNROIFSA-N",
+    "iupac_name": "bis((2R)-N,6-dimethylhept-5-en-2-amine);(2S,3R,4S,5R)-2,3,4,5-tetrahydroxyhexanedioic acid",
     "image_base64": null,
     "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/76853225/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
@@ -89433,11 +89433,11 @@
   },
   {
     "cid": 122706784,
-    "smiles": "O.[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[OH-].[O-]S(=O)(=O)[O-].[O-]S(=O)(=O)[O-].[Mg+2].[Mg+2].[Mg+2].[Mg+2].[Mg+2].[Mg+2].[Mg+2].[Mg+2].[Mg+2].[Mg+2].[Al+3].[Al+3].[Al+3].[Al+3].[Al+3]",
-    "inchikey": "SPPNVMTVMQOKSC-UHFFFAOYSA-A",
-    "iupac_name": "pentaaluminum;decamagnesium;hentriacontahydroxide;disulfate;hydrate",
+    "smiles": null,
+    "inchikey": null,
+    "iupac_name": null,
     "image_base64": null,
-    "compound_error": null
+    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/122706784/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 122706785,
@@ -90729,19 +90729,19 @@
   },
   {
     "cid": 129205616,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1=CC(=CC(=C1C(=O)C2=C(C3=C(S2)C=C(C=C3)O)OC4=CC=C(C=C4)C=CC(=O)O)C)F",
+    "inchikey": "KOAITBOFZOEDOC-BJMVGYQFSA-N",
+    "iupac_name": "(E)-3-[4-[[2-(4-fluoro-2,6-dimethylbenzoyl)-6-hydroxy-1-benzothiophen-3-yl]oxy]phenyl]prop-2-enoic acid",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/129205616/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 129234005,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1=CC(=NC=C1N2C3=C4C(=C(SC4=NC=C3)C(=O)NC5CCCC5NC(=O)C=C)NC2=O)CC(C)C",
+    "inchikey": "OPLNLPWGEZNZFL-ZWKOTPCHSA-N",
+    "iupac_name": "7-[4-methyl-6-(2-methylpropyl)-3-pyridinyl]-6-oxo-N-[(1R,2S)-2-(prop-2-enoylamino)cyclopentyl]-2-thia-5,7,11-triazatricyclo[6.3.1.04,12]dodeca-1(11),3,8(12),9-tetraene-3-carboxamide",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/129234005/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 129240620,
@@ -95193,19 +95193,19 @@
   },
   {
     "cid": 135564527,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "C1=CC(=CC=C1CCC2=CNC3=C2C(=O)NC(=N3)N)C(=O)NC(CCC(=O)[O-])C(=O)[O-].C1=CC(=CC=C1CCC2=CNC3=C2C(=O)NC(=N3)N)C(=O)NC(CCC(=O)[O-])C(=O)[O-].O.O.O.O.O.[Na+].[Na+].[Na+].[Na+]",
+    "inchikey": "ZCTCZKWJFTYNMZ-WKUCUCPSSA-J",
+    "iupac_name": "tetrasodium;bis((2S)-2-[[4-[2-(2-amino-4-oxo-3,7-dihydropyrrolo[2,3-d]pyrimidin-5-yl)ethyl]benzoyl]amino]pentanedioate);pentahydrate",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/135564527/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 135564528,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CC1C=CC=C(C(=O)NC2=C(C(=C3C(=C2O)C(=C(C4=C3C(=O)C(O4)(OC=CC(C(C(C(C(C(C1O)C)O)C)O)C)OC)C)C)O)O)C=NN5CCN(CC5)C6CCCC6)C",
+    "inchikey": "LPUNEQQTZOWCNO-WHXRYXKQSA-N",
+    "iupac_name": "(7S,9E,11S,12S,13S,14R,15R,16R,17S,18S,19E,21E)-26-[(E)-(4-cyclopentylpiperazin-1-yl)iminomethyl]-2,13,15,17,27,29-hexahydroxy-11-methoxy-3,7,12,14,16,18,22-heptamethyl-8,30-dioxa-24-azatetracyclo[23.3.1.14,7.05,28]triaconta-1(29),2,4,9,19,21,25,27-octaene-6,23-dione",
     "image_base64": null,
-    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/135564528/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
+    "compound_error": null
   },
   {
     "cid": 135564531,
@@ -95665,11 +95665,11 @@
   },
   {
     "cid": 135565845,
-    "smiles": "CCCCCCCCCCCCCCCCCCOCCOP(=O)(COCCN1C=NC2=C1N=C(NC2=O)N)OCC3=CC=CC=C3",
-    "inchikey": "AHSNBFKBLUUKAW-UHFFFAOYSA-N",
-    "iupac_name": "2-amino-9-[2-[[2-octadecoxyethoxy(phenylmethoxy)phosphoryl]methoxy]ethyl]-1H-purin-6-one",
+    "smiles": null,
+    "inchikey": null,
+    "iupac_name": null,
     "image_base64": null,
-    "compound_error": null
+    "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/135565845/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
   {
     "cid": 135565884,
@@ -104385,9 +104385,9 @@
   },
   {
     "cid": 166560233,
-    "smiles": null,
-    "inchikey": null,
-    "iupac_name": null,
+    "smiles": "CCN1C2=C(CC3=NN(N=C3C4=C(C=C(C=C4)F)C(OC5=C(N=CC2=C5)N)C)C)C=N1",
+    "inchikey": "DTWUUAFTYSMNQX-GFCCVEGCSA-N",
+    "iupac_name": "(19R)-3-ethyl-16-fluoro-10,19-dimethyl-20-oxa-3,4,9,10,11,23-hexazapentacyclo[19.3.1.02,6.08,12.013,18]pentacosa-1(25),2(6),4,8,11,13(18),14,16,21,23-decaen-22-amine",
     "image_base64": null,
     "compound_error": "compound_props_error:PubChemError:HTTP 503 for https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/166560233/property/CanonicalSMILES,ConnectivitySMILES,InChIKey,IUPACName/JSON: {\n  \"Fault\": {\n    \"Code\": \"PUGREST.ServerBusy\",\n    \"Message\": \"Too many requests or server too busy\"\n  }\n}\n"
   },
