@@ -408253,7 +408253,7 @@
     "cid": 3385
   },
   {
-    "cids": "135802074|3913|27944|3385|135403648|135403647",
+    "cids": "135802074|135403648|3385|135403647|3913|27944",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -408304,7 +408304,7 @@
     "cid": 3385
   },
   {
-    "cids": "71296920|21584061|249332|5460033|65348|22420|2907|5388992|84691|5702198|3385|443939",
+    "cids": "2907|71296920|5460033|3385|5702198|65348|249332|22420|21584061|84691|5388992|41867|443939",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -607381,7 +607381,7 @@
     "cid": 4091
   },
   {
-    "cids": "4369359|16137271|72941722|4091",
+    "cids": "16137271|4369359|4091|72941722",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -935524,7 +935524,7 @@
     "cid": 5743
   },
   {
-    "cids": "5743|134780|9935639",
+    "cids": "134780|9935639|5743",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1178255,7 +1178255,7 @@
     "cid": 10827
   },
   {
-    "cids": "135413552|10836|5234",
+    "cids": "10836|135413552|5234",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Methamphetamine Intoxication|Methamphetamine Disorders|Methamphetamine Abuse",
@@ -1178271,7 +1178271,7 @@
     "cid": 10836
   },
   {
-    "cids": "36604|10836",
+    "cids": "10836|36604",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Methamphetamine",
@@ -1178307,7 +1178307,7 @@
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Methamphetamine Use Disorder",
-    "date": "2026-06-08",
+    "date": "2026-12-11",
     "diseaseids": null,
     "id": "NCT06989853",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT06989853",
@@ -1178335,7 +1178335,7 @@
     "cid": 10836
   },
   {
-    "cids": "1615|10836",
+    "cids": "10836|1615",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Obsessive-Compulsive Disorder",
@@ -1178415,7 +1178415,7 @@
     "cid": 10836
   },
   {
-    "cids": "1615|10836",
+    "cids": "10836|1615",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Healthy|MDMA ('Ecstasy')",
@@ -1178431,7 +1178431,7 @@
     "cid": 10836
   },
   {
-    "cids": "10836|60835|4158|10657292|122252",
+    "cids": "4158|122252|10836|10657292|60835",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Methamphetamine Use Disorder",
@@ -1178447,7 +1178447,7 @@
     "cid": 10836
   },
   {
-    "cids": "25195354|10836|56842185",
+    "cids": "10836|56842185|25195354",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Methamphetamine Use Disorder",
@@ -1178527,7 +1178527,7 @@
     "cid": 10836
   },
   {
-    "cids": "36604|10836",
+    "cids": "10836|36604",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Nasal Congestion",
@@ -1178911,7 +1178911,7 @@
     "cid": 10850
   },
   {
-    "cids": "10866|68553",
+    "cids": "68553|10866",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1178943,7 +1178943,7 @@
     "cid": 10866
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1178960,7 +1178960,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1178977,7 +1178977,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1178994,7 +1178994,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179028,7 +1179028,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179045,7 +1179045,7 @@
     "cid": 10917
   },
   {
-    "cids": "6106|132984777|10917|288",
+    "cids": "288|10917|6106|132984777",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179062,7 +1179062,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179079,7 +1179079,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|3902|288",
+    "cids": "288|3902|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179096,7 +1179096,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179130,7 +1179130,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179147,7 +1179147,7 @@
     "cid": 10917
   },
   {
-    "cids": "305|10917|46874763|288",
+    "cids": "288|10917|46874763|305",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179164,7 +1179164,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179181,7 +1179181,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179198,7 +1179198,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179215,7 +1179215,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179232,7 +1179232,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288|5281915|1156",
+    "cids": "1156|288|5281915|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179249,7 +1179249,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|5462224",
+    "cids": "5462224|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179266,7 +1179266,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179283,7 +1179283,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|892",
+    "cids": "892|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179305,8 +1179305,8 @@
     "collection_code": "clinicaltrials",
     "condition": null,
     "conditions": "Sjogren's Syndrome|Keratoconjunctivitis Sicca",
-    "date": "2025-12-04",
-    "diseaseids": "8225|9236",
+    "date": "2026-12-03",
+    "diseaseids": "9236|8225",
     "id": "NCT03953703",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT03953703",
     "interventions": "Placebo",
@@ -1179317,7 +1179317,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179368,7 +1179368,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179385,7 +1179385,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179402,7 +1179402,7 @@
     "cid": 10917
   },
   {
-    "cids": "58863022|10917|288",
+    "cids": "288|10917|58863022",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179419,7 +1179419,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179436,7 +1179436,7 @@
     "cid": 10917
   },
   {
-    "cids": "6326970|10917|288",
+    "cids": "288|10917|6326970",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179453,7 +1179453,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179470,7 +1179470,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179521,7 +1179521,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179538,7 +1179538,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179555,7 +1179555,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179572,7 +1179572,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179595,7 +1179595,7 @@
     "condition": null,
     "conditions": "Fatigue|Unspecified Adult Solid Tumor, Protocol Specific",
     "date": "2023-07-05",
-    "diseaseids": "7706|8607",
+    "diseaseids": "8607|7706",
     "id": "NCT00091169",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT00091169",
     "interventions": "levocarnitine",
@@ -1179606,7 +1179606,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179623,7 +1179623,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179640,7 +1179640,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179657,7 +1179657,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288|5793",
+    "cids": "288|10917|5793",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179674,7 +1179674,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179691,7 +1179691,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179708,7 +1179708,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|171548|288",
+    "cids": "171548|288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179725,7 +1179725,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|135398744|288",
+    "cids": "288|135398744|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179742,7 +1179742,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179759,7 +1179759,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179776,7 +1179776,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179793,7 +1179793,7 @@
     "cid": 10917
   },
   {
-    "cids": "6106|132984777|10917|288",
+    "cids": "288|10917|6106|132984777",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179810,7 +1179810,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288|5234",
+    "cids": "288|10917|5234",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179827,7 +1179827,7 @@
     "cid": 10917
   },
   {
-    "cids": "441386|392622|441243|10917|60871|21873152|5076|64142",
+    "cids": "441386|5076|392622|64142|10917|21873152|60871|441243",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179844,7 +1179844,7 @@
     "cid": 10917
   },
   {
-    "cids": "44630568|60825|392622|441243|10917|60871|18283|24066|135398739|21873152|5076|64142|64139|35370",
+    "cids": "44630568|60825|5076|18283|64139|35370|392622|64142|21873152|10917|60871|24066|135398739|441243",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179861,7 +1179861,7 @@
     "cid": 10917
   },
   {
-    "cids": "441243|64139|10917|60871|21873152|441384|9843042|5462355|64142|65016",
+    "cids": "441384|9843042|65016|5462355|64139|21873152|64142|10917|60871|441243",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179878,7 +1179878,7 @@
     "cid": 10917
   },
   {
-    "cids": "44630568|60825|135398739|64139|10917|60871|18283|21873152|441384|9843042|5462355|64142|35370",
+    "cids": "441384|9843042|60825|44630568|5462355|18283|64139|35370|21873152|64142|10917|60871|135398739",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179895,7 +1179895,7 @@
     "cid": 10917
   },
   {
-    "cids": "3657|10917|288",
+    "cids": "288|10917|3657",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179912,7 +1179912,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179929,7 +1179929,7 @@
     "cid": 10917
   },
   {
-    "cids": "6106|132984777|10917|288",
+    "cids": "288|10917|6106|132984777",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179946,7 +1179946,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288|5743",
+    "cids": "288|10917|5743",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179980,7 +1179980,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1179997,7 +1179997,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180014,7 +1180014,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180031,7 +1180031,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180048,7 +1180048,7 @@
     "cid": 10917
   },
   {
-    "cids": "2712|104775|10917|288|857|119389|6106",
+    "cids": "6106|288|857|10917|104775|119389|2712",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180082,7 +1180082,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180099,7 +1180099,7 @@
     "cid": 10917
   },
   {
-    "cids": "60823|62976|10917|288|44093",
+    "cids": "62976|44093|288|10917|60823",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180133,7 +1180133,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180150,7 +1180150,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180167,7 +1180167,7 @@
     "cid": 10917
   },
   {
-    "cids": "60823|10917|288|62976",
+    "cids": "62976|288|10917|60823",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180184,13 +1180184,13 @@
     "cid": 10917
   },
   {
-    "cids": "10917|3209|288|69362|5282847|446284|6950804",
+    "cids": "69362|5282847|6950804|288|10917|3209|446284",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
     "conditions": "Cancer|Cancer Cachexia|Weight Loss|Muscle Loss|Muscle Weakness",
     "date": "2018-10-16",
-    "diseaseids": "10325|7133|9710|8607",
+    "diseaseids": "9710|7133|8607|10325",
     "id": "NCT03151291",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT03151291",
     "interventions": "Eicosapentaenoic acid (EPA)",
@@ -1180201,7 +1180201,7 @@
     "cid": 10917
   },
   {
-    "cids": "581|12035|10917|288",
+    "cids": "288|12035|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180218,7 +1180218,7 @@
     "cid": 10917
   },
   {
-    "cids": "6480442|10917|288|9574768|461543",
+    "cids": "9574768|461543|288|10917|6480442",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180235,7 +1180235,7 @@
     "cid": 10917
   },
   {
-    "cids": "60974|10917|288|6420009",
+    "cids": "6420009|10917|288|60974",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180252,7 +1180252,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180269,7 +1180269,7 @@
     "cid": 10917
   },
   {
-    "cids": "60823|62976|10917|288",
+    "cids": "62976|288|10917|60823",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180303,7 +1180303,7 @@
     "cid": 10917
   },
   {
-    "cids": "71485|10917|5066234|288",
+    "cids": "288|10917|5066234|71485",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180354,7 +1180354,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180371,7 +1180371,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180388,7 +1180388,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180405,7 +1180405,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180422,7 +1180422,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180439,7 +1180439,7 @@
     "cid": 10917
   },
   {
-    "cids": "54670067|10917|288|135405876",
+    "cids": "288|10917|54670067|135405876",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180456,13 +1180456,13 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
     "conditions": "Acute Kidney Injury|Renal Insufficiency",
     "date": "2016-03-22",
-    "diseaseids": "11261|10923",
+    "diseaseids": "10923|11261",
     "id": "NCT01786824",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT01786824",
     "interventions": "L-carnitine",
@@ -1180473,7 +1180473,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180490,7 +1180490,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288|54670067",
+    "cids": "288|10917|54670067",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180507,7 +1180507,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180524,7 +1180524,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180541,7 +1180541,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180558,7 +1180558,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180581,7 +1180581,7 @@
     "condition": null,
     "conditions": "Cytomegalovirus Infections|HIV Infections",
     "date": "2013-10-01",
-    "diseaseids": "7387|9765",
+    "diseaseids": "9765|7387",
     "id": "NCT00001082",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT00001082",
     "interventions": "Adefovir dipivoxil placebo",
@@ -1180592,7 +1180592,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180609,7 +1180609,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180626,7 +1180626,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|11333|288|3037557",
+    "cids": "3037557|288|11333|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180643,7 +1180643,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180660,7 +1180660,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|4158|10657292|288",
+    "cids": "288|10917|4158|10657292",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180694,7 +1180694,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180711,7 +1180711,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180728,7 +1180728,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180745,7 +1180745,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180762,7 +1180762,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180779,7 +1180779,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180796,7 +1180796,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180813,13 +1180813,13 @@
     "cid": 10917
   },
   {
-    "cids": "10917|288",
+    "cids": "288|10917",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
     "conditions": "Cardiac Complications|Signs and Symptoms|Muscle Weakness|Anemia|Hypotension",
     "date": "2006-03-01",
-    "diseaseids": "10325|7667|8135|6873",
+    "diseaseids": "6873|8135|10325|7667",
     "id": "NCT00173706",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT00173706",
     "interventions": "L-Carnitine Injection",
@@ -1180830,7 +1180830,7 @@
     "cid": 10917
   },
   {
-    "cids": "60871|10917|5462355|64139",
+    "cids": "64139|10917|60871|5462355",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180864,7 +1180864,7 @@
     "cid": 10917
   },
   {
-    "cids": "44630568|60825|441243|60871|10917|18283|21873152|64142|35370",
+    "cids": "44630568|60825|18283|35370|21873152|64142|10917|60871|441243",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180881,7 +1180881,7 @@
     "cid": 10917
   },
   {
-    "cids": "60871|10917|64142|21873152",
+    "cids": "21873152|64142|10917|60871",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180898,7 +1180898,7 @@
     "cid": 10917
   },
   {
-    "cids": "44630568|60825|10917|60871|18283|5462355|35370",
+    "cids": "44630568|60825|5462355|18283|35370|10917|60871",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1180949,7 +1180949,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|188824|157836",
+    "cids": "157836|10917|188824",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Mild ulcerative colitisColitis ulcerosa leve",
@@ -1180961,12 +1180961,12 @@
     "interventions": null,
     "link": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2011-004770-28",
     "phase": "Phase 3",
-    "status": "Completed, Prematurely Ended",
+    "status": "Prematurely Ended, Completed",
     "title": "Phase III, Parallel-group, Placebo Controlled, Double-blind, Randomized, Multicenter International Study to Investigate the Safety and Efficacy of Propionyl-L-Carnitine (ST261) Modified Release Tablets in Patients Affected by Mild Ulcerative Colitis under Oral Stable Treatment.",
     "cid": 10917
   },
   {
-    "cids": "10917|188824|157836",
+    "cids": "157836|10917|188824",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Mild ulcerative colitis",
@@ -1180978,18 +1180978,18 @@
     "interventions": null,
     "link": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2011-004765-32",
     "phase": "Phase 3",
-    "status": "Completed, Prematurely Ended",
+    "status": "Prematurely Ended, Completed",
     "title": "Phase III, Parallel-group, Placebo Controlled, Double-blind, Randomized, Multicenter International Study to Investigate the Safety and Efficacy of Propionyl-L-carnitine Hydrochloride (ST261) Modified Release Tablets in Patients Affected by Mild Ulcerative Colitis under Oral Stable Treatment",
     "cid": 10917
   },
   {
-    "cids": "1080|10917|2662|193653|19090",
+    "cids": "10917|193653|2662|1080|19090",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Cancer anorexia / cachexia syndrome in patients with advanced tumors of different sites",
     "conditions": null,
     "date": "2011-04-21",
-    "diseaseids": "7133|8607|6910",
+    "diseaseids": "8607|7133|6910",
     "id": "2010-019831-36",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2010-019831-36",
     "interventions": null,
@@ -1181034,7 +1181034,7 @@
     "cid": 10917
   },
   {
-    "cids": "16760703|10917",
+    "cids": "10917|16760703",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Spinal Muscular Atrophy Type I in infants",
@@ -1181051,7 +1181051,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|187889",
+    "cids": "187889|10917",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "cirrhose",
@@ -1181068,13 +1181068,13 @@
     "cid": 10917
   },
   {
-    "cids": "10917|129637432|54454|288",
+    "cids": "54454|129637432|10917|288",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "This study will evaluate the safety and efficacy of combined treatment with L- Carnitine and Simvastatin in reducing the Lipoprotein (a) and triglyceride level of patients with mixed hyperlipidemia. It can also include recently diagnosed patients wih diabetes mellitus type 2, who receive only dietary treatment.Lipoprotein (a) and hyperlipidemia are known risk factors for cardiovascular heart disease.",
     "conditions": null,
     "date": "2008-06-03",
-    "diseaseids": "10737|7920|8078|8079",
+    "diseaseids": "8079|7920|8078|10737",
     "id": "2006-006328-20",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2006-006328-20",
     "interventions": null,
@@ -1181119,13 +1181119,13 @@
     "cid": 10917
   },
   {
-    "cids": "10917|188824|157836",
+    "cids": "157836|10917|188824",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "ULCERATIVE COLITISULCERATIVE COLITIS",
     "conditions": null,
     "date": "2005-12-07",
-    "diseaseids": "7300|7299|9537",
+    "diseaseids": "7300|9537|7299",
     "id": "2005-003471-20",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2005-003471-20",
     "interventions": null,
@@ -1181136,7 +1181136,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|753|288",
+    "cids": "753|10917|288",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "The primary purpose of the study is an examination of the ability of lipid emulsions and carnitin supplementation to reduce the morbidity associated with sepsis and catabolic conditions by altering energy balance, in addition to limiting catabolism in critically ill children and neonates.",
@@ -1181153,7 +1181153,7 @@
     "cid": 10917
   },
   {
-    "cids": "10917|188824|157836",
+    "cids": "157836|10917|188824",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "BIOEQUIVALENCE /BIOAVAILABILITY STUDY",
@@ -1181311,7 +1181311,7 @@
     "condition": "Fatigue symptoms in Parkinson's disease.",
     "conditions": null,
     "date": "2008-02-04",
-    "diseaseids": "8805|7706",
+    "diseaseids": "7706|8805",
     "id": "2007-002195-34",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2007-002195-34",
     "interventions": null,
@@ -1181337,7 +1181337,7 @@
     "cid": 10987
   },
   {
-    "cids": "60838|10997|9887053|60953|154731058|9887054|3385",
+    "cids": "10997|3385|9887054|9887053|154731058|60838|60953",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Rectal Neoplasms",
@@ -1181386,13 +1181386,13 @@
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Cervical Dystonia",
-    "date": "2026-05-15",
+    "date": "2026-12-03",
     "id": "NCT07140874",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT07140874",
     "interventions": "Placebo",
     "link": "https://clinicaltrials.gov/ct2/show/NCT07140874",
     "phase": "Phase 2",
-    "status": "Recruiting",
+    "status": "Active, not recruiting",
     "title": "Zinc as an Adjunctive Therapy for Cervical Dystonia",
     "cid": 11023
   },
@@ -1181412,7 +1181412,7 @@
     "cid": 11023
   },
   {
-    "cids": "73415824|5460703|3652|3033819|118701720|447043|54670067|5283711|165339223|11023|5280795",
+    "cids": "5280795|5460703|165339223|118701720|11023|3033819|73415824|3652|447043|5283711|54670067",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "COVID19",
@@ -1181427,7 +1181427,7 @@
     "cid": 11023
   },
   {
-    "cids": "3007857|14806|11023|443445",
+    "cids": "3007857|443445|14806|11023",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Healthy",
@@ -1181442,7 +1181442,7 @@
     "cid": 11023
   },
   {
-    "cids": "71376|24644|5360315|11029",
+    "cids": "24644|5360315|11029|71376",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1181525,7 +1181525,7 @@
     "cid": 11057
   },
   {
-    "cids": "168315377|443663|6433272|16219709|138403272|118989704|146156144|177833644|73952271|5311331|44424838|154731068|14960|133124921|60196358|6420032|129627734|5702099|71308475|4568|6708468|11057|177746969|24840667|162343947|11286230",
+    "cids": "177833644|5311331|118989704|6420032|14960|154731068|162343947|60196358|443663|11057|133124921|168315377|71308475|73952271|138403272|129627734|24840667|6433272|146156144|177746969|44424838|11286230|4568|16219709|5702099|6708468",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Candidiasis, Oral",
@@ -1181558,7 +1181558,7 @@
     "cid": 11065
   },
   {
-    "cids": "6436173|6450840|11065|4031|46783403",
+    "cids": "6436173|6450840|4031|46783403|11065",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1181581,7 +1181581,7 @@
     "condition": null,
     "conditions": "HIV Infections|Peripheral Nervous System Disease",
     "date": "2021-11-03",
-    "diseaseids": "8854|9765",
+    "diseaseids": "9765|8854",
     "id": "NCT00000817",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT00000817",
     "interventions": "Amitriptyline hydrochloride placebo",
@@ -1181592,13 +1181592,13 @@
     "cid": 11065
   },
   {
-    "cids": "11065|3246155|6450840|1201549|238053|8584|21467",
+    "cids": "1201549|6450840|8584|11065|238053|21467|3246155",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
     "conditions": "HIV Infections|Peripheral Nervous System Disease",
     "date": "2021-10-29",
-    "diseaseids": "8854|9765",
+    "diseaseids": "9765|8854",
     "id": "NCT00000793",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT00000793",
     "interventions": "Amitriptyline hydrochloride",
@@ -1181609,7 +1181609,7 @@
     "cid": 11065
   },
   {
-    "cids": "16219577|15851|6450840|11065|6314",
+    "cids": "6450840|16219577|11065|6314|15851",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1181626,7 +1181626,7 @@
     "cid": 11065
   },
   {
-    "cids": "6450840|5284592|11065",
+    "cids": "6450840|11065|5284592",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1181655,12 +1181655,12 @@
     "interventions": null,
     "link": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2022-000435-23",
     "phase": "Phase 2",
-    "status": "Completed, Ongoing",
+    "status": "Ongoing, Completed",
     "title": "A multicenter, randomized, double-blind, parallel group, placebo controlled, Phase 2 study to assess the efficacy and safety of ATX01 (topical amitriptyline hydrochloride 10% and 15% w/w) in comparison to placebo, in cancer survivor adult patients with chemotherapy-induced peripheral neuropathy (CIPN)",
     "cid": 11065
   },
   {
-    "cids": "59774|2160|71420|4595|6450840|3955|11065",
+    "cids": "4595|11065|2160|71420|59774|3955|6450840",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Diarrhoea in patients with stable ulcerative colitis.",
@@ -1181694,7 +1181694,7 @@
     "cid": 11065
   },
   {
-    "cids": "27400|5281056|6450840|441308|62882|5284627|6420057|11065|11957594",
+    "cids": "5284627|11065|11957594|441308|27400|5281056|6420057|6450840|62882",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Migraine prevention",
@@ -1181706,12 +1181706,12 @@
     "interventions": null,
     "link": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2018-001228-20",
     "phase": "Phase 4",
-    "status": "Completed, Ongoing, GB - no longer in EU/EEA",
+    "status": "Ongoing, GB - no longer in EU/EEA, Completed",
     "title": "A 12-month prospective, randomized, interventional, global, multi-center, active-controlled study comparing sustained benefit of two treatment paradigms (erenumab qm vs. oral prophylactics) in adult episodic migraine patients",
     "cid": 11065
   },
   {
-    "cids": "4011|135398737|43815|4830|2801|5281025|6918224|122252|60834|219099|6419921|15387|60835|25058200|5384136|8228|11065|146570|5584|5656|4543|62878|68539|4205|5324346|60795|5002|60854|5073|62857|667477|135398745|3158|2771|3696|68617|71478|5282318|63009|9560989",
+    "cids": "122252|3158|68539|9560989|60795|5073|15387|5002|71478|2771|5656|667477|60835|3696|146570|5324346|135398745|5384136|62857|4011|4205|6419921|219099|4543|25058200|6918224|63009|5282318|135398737|68617|4830|5281025|62878|60854|11065|60834|2801|8228|43815|5584",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "therapeutic use in clinical practiseTherapeutische Anwendung im klinischen Alltag",
@@ -1181728,7 +1181728,7 @@
     "cid": 11065
   },
   {
-    "cids": "2160|3821|11065|15851",
+    "cids": "3821|15851|11065|2160",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Patients with peripheral neuropathic pain or scar painPatiënten met perifere neuropatische of litteken pijn",
@@ -1181745,13 +1181745,13 @@
     "cid": 11065
   },
   {
-    "cids": "6420022|3958|441338|4506|5384200|3036679|37368|14434|13314|6419921|62935|11065|5735|2712|4205|6450840|2441|3033860|2118|5391|4616|3016|6917853|3380|68551|2451|12747760|9884029",
+    "cids": "68551|3016|2712|2451|13314|37368|4616|12747760|3380|3958|6450840|4205|6419921|5384200|2118|62935|441338|2441|6917853|5391|9884029|6420022|11065|3036679|4506|5735|14434|3033860",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Depression, anxiety, sleep disorders",
     "conditions": null,
     "date": "2014-05-28",
-    "diseaseids": "9251|7428|6923",
+    "diseaseids": "6923|9251|7428",
     "id": "2013-004936-31",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2013-004936-31",
     "interventions": null,
@@ -1181762,13 +1181762,13 @@
     "cid": 11065
   },
   {
-    "cids": "2160|43815|3958|25267092|2801|33746|11473982|13314|5282487|19493|5530|5384136|5584|11065|4543|62878|441233|77995|2802|4205|6450840|68539|5324346|2441|114766|2118|3386|6504735|62857|3016|441358|2771|3380|5282318|68617|63009|62923|9560989",
+    "cids": "77995|3016|9560989|68539|13314|114766|5530|2771|5282487|5324346|5384136|2160|33746|62857|3380|3958|6450840|4205|6504735|4543|2802|63009|3386|2118|441233|5282318|11473982|2441|68617|441358|62878|11065|62923|2801|19493|43815|25267092|5584",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Emotional disorders specified as anxiety disorders (e.g., panic disorder, generalized anxiety disorder, social phobia, specific phobia), mood disorders (e.g., major depressive disorder, dysthymia), somatizations (e.g., somatization disorder, pain disorder)Desórdenes emocionales como trastornos de ansiedad (e.g., trastorno de pánico, trastorno de ansiedad generalizada, fobia social, fobia específica), trastornos del estado de ánimo (e.g., trastorno depresivo mayor, distimia) y trastornos somatomorfos (e.g., trastorno por somatización, trastorno por dolor)",
     "conditions": null,
     "date": "2013-12-26",
-    "diseaseids": "2991|9893|6923|7427|10418|6606|9258|10353",
+    "diseaseids": "10353|7427|9893|2991|10418|6606|6923|9258",
     "id": "2013-001955-11",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2013-001955-11",
     "interventions": null,
@@ -1181779,7 +1181779,7 @@
     "cid": 11065
   },
   {
-    "cids": "33741|6450840|63013|667511|11065",
+    "cids": "11065|63013|667511|6450840|33741",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Major Depressive Disorder",
@@ -1181796,13 +1181796,13 @@
     "cid": 11065
   },
   {
-    "cids": "62878|441358|2771|77995|6504735|6450840|43815|5282318|114766|63009|62923|5656|20313|11065|146570|146571",
+    "cids": "62878|77995|63009|11065|146570|62923|5282318|114766|20313|43815|146571|6450840|2771|5656|6504735|441358",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "- Major Depression, single or recurrent, without psychotic features- Bipolar Disorders, currently depressed, without psychotic features",
     "conditions": null,
     "date": "2012-01-30",
-    "diseaseids": "7428|7040|9013|7427",
+    "diseaseids": "9013|7427|7040|7428",
     "id": "2011-003190-29",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2011-003190-29",
     "interventions": null,
@@ -1181813,7 +1181813,7 @@
     "cid": 11065
   },
   {
-    "cids": "2160|43815|2801|146571|122252|60834|5282487|8228|60835|5384136|11065|146570|5656|4543|62878|77995|68539|6450840|5324346|3386|62857|441358|2771|3696|68617|63009|62923|9560989",
+    "cids": "77995|122252|68539|9560989|2771|5656|5282487|60835|3696|146570|5324346|5384136|2160|62857|6450840|4543|63009|3386|146571|441358|68617|62878|11065|60834|62923|2801|8228|43815",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Pregnant women with psychiatric morbidity and an strong indication for using antidepressants",
@@ -1181830,7 +1181830,7 @@
     "cid": 11065
   },
   {
-    "cids": "16051948|11069|16211610|164886664",
+    "cids": "16211610|164886664|16051948|11069",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "COVID-19",
@@ -1181846,7 +1181846,7 @@
     "cid": 11069
   },
   {
-    "cids": "16211610|11069|4911|16051948|164886664|35370",
+    "cids": "164886664|11069|4911|35370|16211610|16051948",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "HIV Infections",
@@ -1181862,12 +1181862,12 @@
     "cid": 11069
   },
   {
-    "cids": "16051948|11069|16211610|164886664",
+    "cids": "16211610|164886664|16051948|11069",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Rhinitis|Sinusitis",
     "date": "2019-03-13",
-    "diseaseids": "9111|9234",
+    "diseaseids": "9234|9111",
     "id": "NCT02630472",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT02630472",
     "interventions": "Placebo",
@@ -1181878,7 +1181878,7 @@
     "cid": 11069
   },
   {
-    "cids": "16051948|11069|16211610|164886664",
+    "cids": "16211610|164886664|16051948|11069",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Healthy",
@@ -1181894,7 +1181894,7 @@
     "cid": 11069
   },
   {
-    "cids": "77999|16211610|11069|16051948|164886664",
+    "cids": "164886664|11069|16211610|16051948|77999",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Healthy",
@@ -1181910,7 +1181910,7 @@
     "cid": 11069
   },
   {
-    "cids": "16211610|11069|2764|16051948|164886664",
+    "cids": "164886664|2764|11069|16211610|16051948",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Healthy",
@@ -1181926,7 +1181926,7 @@
     "cid": 11069
   },
   {
-    "cids": "16051948|11069|16211610|164886664",
+    "cids": "16211610|164886664|16051948|11069",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Healthy|Renal Impairment",
@@ -1181942,7 +1181942,7 @@
     "cid": 11069
   },
   {
-    "cids": "16051948|11069|16211610|164886664",
+    "cids": "16211610|164886664|16051948|11069",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Healthy",
@@ -1181958,7 +1181958,7 @@
     "cid": 11069
   },
   {
-    "cids": "16051948|11069|16211610|164886664",
+    "cids": "16211610|164886664|16051948|11069",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Healthy",
@@ -1181988,7 +1181988,7 @@
     "cid": 11092
   },
   {
-    "cids": "11103|45006077",
+    "cids": "45006077|11103",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Extrahepatic Cholangiocarcinoma",
@@ -1182004,7 +1182004,7 @@
     "cid": 11103
   },
   {
-    "cids": "11103|45006077",
+    "cids": "45006077|11103",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Recurrent Glioblastoma (WHO-Grade IV Glioma)",
@@ -1182020,7 +1182020,7 @@
     "cid": 11103
   },
   {
-    "cids": "11103|45006077",
+    "cids": "45006077|11103",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "conditions": "Cholangiocarcinoma Non-resectable",
@@ -1182052,7 +1182052,7 @@
     "cid": 11103
   },
   {
-    "cids": "11112|76972985|3019|938",
+    "cids": "938|3019|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182069,7 +1182069,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182086,7 +1182086,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182103,7 +1182103,7 @@
     "cid": 11112
   },
   {
-    "cids": "14180|11112|439924|936|938|76972985|4661174",
+    "cids": "938|4661174|76972985|439924|11112|14180|936",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182120,7 +1182120,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182137,7 +1182137,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|53477580|938",
+    "cids": "938|53477580|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182154,13 +1182154,13 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|3019|938",
+    "cids": "938|3019|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
     "conditions": "Diabetes Mellitus, Type 2|Glucose, High Blood|Glucose Metabolism Disorders",
     "date": "2023-06-05",
-    "diseaseids": "10805|7440",
+    "diseaseids": "7440|10805",
     "id": "NCT03685773",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT03685773",
     "interventions": "Nicotinic acid",
@@ -1182171,7 +1182171,7 @@
     "cid": 11112
   },
   {
-    "cids": "58595720|3339|54454|11112|60823|56842239|62976|76972985|53232|129637432|938|150311|446157|1548972|54687",
+    "cids": "62976|938|150311|56842239|53232|54454|1548972|76972985|129637432|446157|3339|58595720|60823|11112|54687",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182188,7 +1182188,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|5281243|938",
+    "cids": "938|11112|5281243|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182205,7 +1182205,7 @@
     "cid": 11112
   },
   {
-    "cids": "58595720|3339|54454|11112|60823|56842239|62976|76972985|53232|129637432|938|150311|446157|1548972|54687",
+    "cids": "62976|938|150311|56842239|53232|54454|1548972|76972985|129637432|446157|3339|58595720|60823|11112|54687",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182222,7 +1182222,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182239,7 +1182239,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182256,7 +1182256,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182273,7 +1182273,7 @@
     "cid": 11112
   },
   {
-    "cids": "3339|11112|56842239|76972985|938|150311",
+    "cids": "938|150311|56842239|76972985|3339|11112",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182290,7 +1182290,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|5834|247935|938|76972985|13018150",
+    "cids": "938|13018150|5834|76972985|11112|247935",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182307,7 +1182307,7 @@
     "cid": 11112
   },
   {
-    "cids": "3339|11112|56842239|76972985|938|150311",
+    "cids": "938|150311|56842239|76972985|3339|11112",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182324,7 +1182324,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182341,13 +1182341,13 @@
     "cid": 11112
   },
   {
-    "cids": "54454|11112|129637432|938|76972985",
+    "cids": "938|54454|76972985|129637432|11112",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
     "conditions": "Dyslipidemia|Atherosclerosis",
     "date": "2011-07-22",
-    "diseaseids": "10898|10895",
+    "diseaseids": "10895|10898",
     "id": "NCT00712049",
     "id_url": "https://clinicaltrials.gov/ct2/show/NCT00712049",
     "interventions": "Nicotinic Acid",
@@ -1182358,7 +1182358,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182375,7 +1182375,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182392,7 +1182392,7 @@
     "cid": 11112
   },
   {
-    "cids": "11112|76972985|938",
+    "cids": "938|11112|76972985",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
@@ -1182409,7 +1182409,7 @@
     "cid": 11112
   },
   {
-    "cids": "56842239|938|3339|11112|150311|76972985",
+    "cids": "11112|3339|938|76972985|56842239|150311",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Dyslipidemia",
@@ -1182426,13 +1182426,13 @@
     "cid": 11112
   },
   {
-    "cids": "938|129637432|11112|54454|76972985",
+    "cids": "11112|938|54454|76972985|129637432",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Inhibiting the progression of atherosclerosis in patients with carotid arteries stenosis and dyslipidemia.",
     "conditions": null,
     "date": "2015-03-02",
-    "diseaseids": "10898|7334|10895",
+    "diseaseids": "10895|7334|10898",
     "id": "2014-003213-29",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2014-003213-29",
     "interventions": null,
@@ -1182443,7 +1182443,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|11948701|11112|53255421|76972985",
+    "cids": "11112|938|11948701|76972985|53255421",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "cardiopatía isquémica prematura y concentraciones elevadas de colesterol-HDL",
@@ -1182460,13 +1182460,13 @@
     "cid": 11112
   },
   {
-    "cids": "9867642|938|11112|76972985",
+    "cids": "11112|938|76972985|9867642",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Primary Hypercholesterolemia or Mixed Dyslipidemia",
     "conditions": null,
     "date": "2011-03-15",
-    "diseaseids": "8066|10895",
+    "diseaseids": "10895|8066",
     "id": "2010-021627-27",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2010-021627-27",
     "interventions": null,
@@ -1182477,7 +1182477,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|11112|76972985",
+    "cids": "11112|938|76972985",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Dyslipoproteinemia",
@@ -1182494,7 +1182494,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|11948701|11112|76972985",
+    "cids": "11112|938|76972985|11948701",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Hypercholesterolaemia.",
@@ -1182511,7 +1182511,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|11948701|11112|76972985",
+    "cids": "11112|938|76972985|11948701",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Polycystic ovary syndrome",
@@ -1182528,7 +1182528,7 @@
     "cid": 11112
   },
   {
-    "cids": "9867642|938|11948701|11112|76972985",
+    "cids": "11112|938|11948701|9867642|76972985",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Dyslipidemia",
@@ -1182545,7 +1182545,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|60823|11227182|129637432|11112|54454|656846|92135132|60822|76972985|62976",
+    "cids": "11112|938|60823|92135132|60822|11227182|54454|76972985|656846|129637432|62976",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Mixed Hyperlipidemia",
@@ -1182562,7 +1182562,7 @@
     "cid": 11112
   },
   {
-    "cids": "56842239|938|11112|76972985",
+    "cids": "11112|938|76972985|56842239",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Dyslipidemia with uncontrolled elevated triglycerides",
@@ -1182579,13 +1182579,13 @@
     "cid": 11112
   },
   {
-    "cids": "938|11112|76972985",
+    "cids": "11112|938|76972985",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Patients in this study do have symptomes like dyspnea, reduced maximum stress and do have a weakness feeling.We are analysing the endothelial function via the FMD-methode: Before and after a Niaspan-treatment of 6 months.",
     "conditions": null,
     "date": "2007-10-05",
-    "diseaseids": "10325|7521",
+    "diseaseids": "7521|10325",
     "id": "2007-002023-32",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2007-002023-32",
     "interventions": null,
@@ -1182596,13 +1182596,13 @@
     "cid": 11112
   },
   {
-    "cids": "938|11112|76972985",
+    "cids": "11112|938|76972985",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Lipoprotein (Lp)(a) has been associated with an increased risk of coronary heart disease, cerebrovascular disease, and peripheral arterial vascular disease. Potential therapies to reduce elevated Lp(a) levels include nicotinic acid (niacin), but there is a lack of randomised controlled studies assessing the effectiveness of these therapies in lowering Lp(a) as a primary endpoint and in reducing cardiovascular events in the long term.",
     "conditions": null,
     "date": "2007-09-28",
-    "diseaseids": "9585|11264|7181|7224|7347",
+    "diseaseids": "7347|7224|7181|11264|9585",
     "id": "2006-005710-12",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2006-005710-12",
     "interventions": null,
@@ -1182613,13 +1182613,13 @@
     "cid": 11112
   },
   {
-    "cids": "938|129637432|11112|54454|76972985",
+    "cids": "11112|938|54454|76972985|129637432",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Hypercholesterolemia and Mixed Dyslipidemia",
     "conditions": null,
     "date": "2007-07-30",
-    "diseaseids": "8066|10895",
+    "diseaseids": "10895|8066",
     "id": "2007-002516-26",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2007-002516-26",
     "interventions": null,
@@ -1182630,7 +1182630,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|11112|76972985",
+    "cids": "11112|938|76972985",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Hypercholesterolemia",
@@ -1182647,13 +1182647,13 @@
     "cid": 11112
   },
   {
-    "cids": "938|60823|11227182|129637432|11112|54454|656846|92135132|60822|76972985|62976",
+    "cids": "11112|938|60823|92135132|60822|11227182|54454|76972985|656846|129637432|62976",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Hypercholesterolemia or Mixed Dyslipidemia",
     "conditions": null,
     "date": "2007-07-11",
-    "diseaseids": "8066|10895",
+    "diseaseids": "10895|8066",
     "id": "2007-002017-39",
     "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2007-002017-39",
     "interventions": null,
@@ -1182664,7 +1182664,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|11112|76972985",
+    "cids": "11112|938|76972985",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "coronary artery disease and lipid disorder",
@@ -1182681,7 +1182681,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|129637432|11112|54454|76972985",
+    "cids": "11112|938|54454|76972985|129637432",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Diabetic patients at high risk for CVD",
@@ -1182698,7 +1182698,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|11112|76972985",
+    "cids": "11112|938|76972985",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Women or men > 35 and < 80 years of age with a documented, clinically stable coronary artery disease (CAD) and a flow-mediated vasodilatation (FMD) of less than 8% from the heart catheter register of the department of medicine II, Johannes Gutenberg-University Mainz.",
@@ -1182715,7 +1182715,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|11112|76972985",
+    "cids": "11112|938|76972985",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Hypercholesterolemia",
@@ -1182732,7 +1182732,7 @@
     "cid": 11112
   },
   {
-    "cids": "938|76972985|2244|11112|129637432|54454|5281064|14219|6604464|168312271",
+    "cids": "11112|938|5281064|14219|76972985|54454|2244|168312271|129637432|6604464",
     "collection": "EU Clinical Trials Register",
     "collection_code": "clinicaltrials_eu",
     "condition": "Patients at high risk for CVD",
@@ -1728079,5 +1728079,21 @@
     "status": "Completed",
     "title": "Effect of Food on Pharmacokinetics of MY008211A Tablets in Healthy Adult Subjects",
     "cid": 164517045
+  },
+  {
+    "cids": "71509114",
+    "collection": "ClinicalTrials.gov",
+    "collection_code": "clinicaltrials",
+    "conditions": "Hepatitis C",
+    "date": "2018-10-25",
+    "diseaseids": "7996",
+    "id": "NCT01930058",
+    "id_url": "https://clinicaltrials.gov/ct2/show/NCT01930058",
+    "interventions": "MK-8876",
+    "link": "https://clinicaltrials.gov/ct2/show/NCT01930058",
+    "phase": "Phase 1",
+    "status": "Completed",
+    "title": "Safety, Pharmacokinetics, and Pharmacodynamics of MK-8876 in Participants With Hepatitis C Infection (MK-8876-003)",
+    "cid": 71509114
   }
 ]
