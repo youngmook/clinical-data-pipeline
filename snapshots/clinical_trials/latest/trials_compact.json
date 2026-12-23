@@ -408219,7 +408219,7 @@
     "cid": 3385
   },
   {
-    "cids": "3385|135403647|135802074|135403648",
+    "cids": "135403648|135802074|135403647|3385",
     "collection": "ClinicalTrials.gov",
     "collection_code": "clinicaltrials",
     "condition": null,
