@@ -1739059,5 +1739059,19 @@
     "status": "Unknown status",
     "title": "Topical Collagen-Silver Versus Standard Care Following Removal of Ingrown Nails",
     "cid": 452254
+  },
+  {
+    "cids": "68617|5384136|62878|4205|9560989|43815|122252|2771|3696|3158|5324346|5281025|2801|667477|6918224|135398745|25058200|68539|60854|60795|8228|11065|71478|6419921|62857|5002|5073|4543|4011|60835|60834|15387|5282318|219099|146570|5584|63009|135398737|5656|4830",
+    "collection": "EU Clinical Trials Register",
+    "collection_code": "clinicaltrials_eu",
+    "condition": "therapeutic use in clinical practiseTherapeutische Anwendung im klinischen Alltag",
+    "date": "2017-02-28",
+    "id": "2013-004881-33",
+    "id_url": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2013-004881-33",
+    "link": "https://www.clinicaltrialsregister.eu/ctr-search/search?query=2013-004881-33",
+    "phase": "Phase 3",
+    "status": "Completed",
+    "title": "Pharmacovigilance in children and adolescents:",
+    "cid": 71478
   }
 ]
